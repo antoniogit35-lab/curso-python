@@ -1,0 +1,1 @@
+Carpeta para la realización del curso de fundamentos de Python 2
